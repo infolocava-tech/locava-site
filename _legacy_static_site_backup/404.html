@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page Not Found | Locava</title>
+    <meta
+      name="description"
+      content="The page you're looking for doesn't exist. Return to Locava's homepage to explore our web design services."
+    />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.locava.ca/404.html" />
+    
+    <!-- Favicons -->
+    <link rel="icon" href="/favicon.ico?v=4" sizes="32x32" />
+    <link rel="icon" href="/icon.svg?v=4" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
+    <link rel="manifest" href="/site.webmanifest?v=4" />
+
+    <!-- Additional meta for better search appearance -->
+    <meta name="theme-color" content="#000000" />
+    <meta name="msapplication-TileColor" content="#000000" />
+    <meta name="msapplication-TileImage" content="/icon-512.png" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="images/locava-logo-new.png" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Page Transition Overlay -->
+    <div id="transition-overlay"></div>
+
+    <a class="sr-only" href="#main">Skip to main content</a>
+    <header class="site-header site-header--light">
+      <div class="container site-header__bar">
+        <a class="site-logo" href="/" aria-label="Locava">
+          <img src="images/locava-logo-new.png" alt="Locava">
+        </a>
+        <button
+          class="site-nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="sr-only">Toggle navigation</span>
+          <span class="site-nav__toggle-bars">
+            <span class="site-nav__toggle-bar"></span>
+            <span class="site-nav__toggle-bar"></span>
+            <span class="site-nav__toggle-bar"></span>
+          </span>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+          <div class="site-nav__cta">
+            <a class="button button--primary" href="/contact">Get Free Quote</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="section section--light">
+        <div class="container">
+          <div style="text-align: center; max-width: 600px; margin: 0 auto; padding: 4rem 0;">
+            <h1 class="section__heading" style="font-size: 6rem; margin-bottom: 1rem;">404</h1>
+            <h2 class="section__subheading" style="margin-bottom: 2rem;">Page Not Found</h2>
+            <p style="margin-bottom: 2rem; color: var(--color-text-secondary);">
+              Sorry, the page you're looking for doesn't exist or has been moved.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+              <a class="button button--primary" href="/">Go to Homepage</a>
+              <a class="button button--secondary" href="/contact">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__column footer__column--brand">
+            <a class="footer__logo" href="/" aria-label="Locava">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img">
+                <defs>
+                  <linearGradient id="locavaGradientFooter" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="420" y2="60">
+                    <stop offset="0%" stop-color="var(--logo-start)" />
+                    <stop offset="100%" stop-color="var(--logo-end)" />
+                  </linearGradient>
+                </defs>
+                <g fill="none" stroke="url(#locavaGradientFooter)" stroke-width="6.6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="4">
+                  <g transform="translate(0,20)">
+                    <path d="M0 0v80h44" />
+                  </g>
+                  <g transform="translate(60,20)">
+                    <circle cx="40" cy="40" r="36" />
+                  </g>
+                  <g transform="translate(122,20)">
+                    <path d="M54 4 A40 40 0 0 0 0 40 A40 40 0 0 0 54 76" />
+                  </g>
+                  <g transform="translate(192,20)">
+                    <path d="M0 80L36 0l36 80" />
+                  </g>
+                  <g transform="translate(264,20)">
+                    <path d="M0 0l36 80 36-80" />
+                  </g>
+                  <g transform="translate(336,20)">
+                    <path d="M0 80L36 0l36 80" />
+                  </g>
+                </g>
+              </svg>
+            </a>
+            <p class="footer__tagline">
+              Building high-performing websites for British Columbia businesses.
+            </p>
+          </div>
+          <div class="footer__column">
+            <h4>Quick Links</h4>
+            <ul class="footer__links">
+              <li><a href="/">Home</a></li>
+              <li><a href="/pricing">Pricing</a></li>
+              <li><a href="/portfolio">Portfolio</a></li>
+              <li><a href="/about">About</a></li>
+              <li><a href="/contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__column">
+            <h4>Contact</h4>
+            <div class="footer__contact">
+              <a class="footer__contact-link" href="mailto:info@locava.ca">info@locava.ca</a>
+              <a class="footer__contact-link" href="tel:+12369950243">+1 (236) 995-0243</a>
+              <span class="footer__contact-note">British Columbia, Canada</span>
+            </div>
+          </div>
+          <div class="footer__column">
+            <h4>Follow Us</h4>
+            <div class="footer__social">
+              <a href="https://www.instagram.com/locava.ca/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://www.linkedin.com/company/locava-canada/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© <span id="footer-year">2024</span> Locava</span>
+          <div class="icon-row">
+            <a href="/privacy">Privacy</a>
+            <a href="/terms">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+        <!-- Apple Animations -->
+    <script src="apple-animations.js" defer></script>
+
+    <!-- Existing scripts -->
+    <script src="preload.js" defer></script>
+    <script src="scripts.js" defer></script>
+    <script src="scripts/analytics-consent.js" defer></script>
+
+  </body>
+</html>

@@ -1,0 +1,157 @@
+/* ===================================
+   MODERN PORTFOLIO GRID DESIGN
+   Inspired by contemporary portfolio layouts
+   =================================== */
+
+/* Modern Portfolio Grid - 2 columns */
+.portfolio-grid-modern {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px;
+  margin-top: 64px;
+}
+
+/* Portfolio Card */
+.portfolio-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: #ffffff;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  position: relative;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Card Image Container */
+.portfolio-card__image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.portfolio-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+              filter 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-card:hover .portfolio-card__image img {
+  transform: scale(1.05);
+  filter: brightness(0.95);
+}
+
+/* Subtle overlay on hover */
+.portfolio-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.portfolio-card:hover .portfolio-card__overlay {
+  opacity: 1;
+}
+
+/* Card Content */
+.portfolio-card__content {
+  padding: 32px 0;
+  background: #ffffff;
+}
+
+.portfolio-card__title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #000000;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  transition: color 0.3s ease;
+}
+
+.portfolio-card:hover .portfolio-card__title {
+  color: #333333;
+}
+
+/* Meta Information */
+.portfolio-card__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.portfolio-card__category {
+  font-size: 0.9375rem;
+  color: #666666;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.portfolio-card__year {
+  font-size: 0.9375rem;
+  color: #999999;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .portfolio-grid-modern {
+    gap: 40px;
+  }
+  
+  .portfolio-card__title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-grid-modern {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  
+  .portfolio-card__content {
+    padding: 24px 0;
+  }
+  
+  .portfolio-card__title {
+    font-size: 1.5rem;
+  }
+  
+  .portfolio-card__meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-grid-modern {
+    gap: 40px;
+  }
+  
+  .portfolio-card__title {
+    font-size: 1.375rem;
+  }
+  
+  .portfolio-card__category,
+  .portfolio-card__year {
+    font-size: 0.875rem;
+  }
+}
+

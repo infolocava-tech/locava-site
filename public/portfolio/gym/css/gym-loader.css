@@ -1,0 +1,68 @@
+/* ============================================
+   DISABLE LOCAVA TRANSITIONS ON GYM PAGES
+   ============================================ */
+
+/* Force hide Locava's page transition overlay - EVERYWHERE */
+.page-transition-overlay,
+.initial-loading-screen,
+.transition-panel,
+.transition-text,
+.transition-logo {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translateY(100%) !important;
+}
+
+/* Force hide on gym pages specifically */
+body.gym-page .page-transition-overlay,
+body.gym-page .initial-loading-screen,
+body.gym-page .transition-panel,
+body.gym-page .transition-text,
+body.gym-page .transition-logo {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translateY(100%) !important;
+}
+
+/* Ensure body is always visible on gym pages */
+body.gym-page {
+    visibility: visible !important;
+}
+
+/* Disable all page transition animations on gym pages - but allow content animations */
+body.gym-page .page-transition-overlay,
+body.gym-page .page-transition-overlay *,
+body.gym-page .initial-loading-screen,
+body.gym-page .initial-loading-screen *,
+body.gym-page .transition-panel,
+body.gym-page .transition-panel *,
+body.gym-page .gym-loader,
+body.gym-page .gym-loader * {
+    animation: none !important;
+}
+
+/* Override any transition classes */
+body.gym-page.page-transitioning,
+body.gym-page.page-loading,
+body.gym-page.page-loaded {
+    visibility: visible !important;
+}
+
+/* ============================================
+   APEX GYM LOADING SCREEN - DISABLED
+   No loading animations
+   ============================================ */
+
+.gym-loader {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+/* All loader animations and styles disabled - no loading screen */
+

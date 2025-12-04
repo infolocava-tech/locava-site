@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Forms - Locava</title>
+</head>
+<body>
+  <!-- Hidden form for Netlify Forms detection -->
+  <!-- This file is never shown to users, it's just for Netlify to detect the form structure -->
+  <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="contact" />
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="tel" name="phone" />
+    <input type="text" name="company" />
+    <select name="budget">
+      <option value="">Select a budget range</option>
+      <option value="$3,000 - $5,000">$3,000 - $5,000</option>
+      <option value="$5,000 - $10,000">$5,000 - $10,000</option>
+      <option value="$10,000 - $20,000">$10,000 - $20,000</option>
+      <option value="$20,000+">$20,000+</option>
+    </select>
+    <textarea name="message"></textarea>
+    <input type="text" name="bot-field" />
+  </form>
+</body>
+</html>

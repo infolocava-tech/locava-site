@@ -1,0 +1,169 @@
+/* ============================================
+   MODERN PAGE TRANSITIONS
+   Simple wipe transition from bottom to top
+   ============================================ */
+
+/* Transition Overlay */
+.page-transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99999;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Single Sliding Panel - Wipes from bottom to top */
+.transition-panel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #FF6B00 0%, #FF8C00 100%);
+    transform: translateY(100%);
+    transition: none;
+    will-change: transform;
+}
+
+/* Hide unused panels */
+.transition-panel-2,
+.transition-panel-3 {
+    display: none;
+}
+
+/* Loader - centered on panel */
+.transition-loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+    opacity: 0;
+}
+
+.loader-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: white;
+    margin: 0 auto 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.loader-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: white;
+    text-align: center;
+    letter-spacing: 0.2em;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Slide in animation - bottom to middle (covers screen) */
+.page-transition-overlay.slide-in .transition-panel {
+    animation: wipeUpCover 0.65s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+.page-transition-overlay.slide-in .transition-loader {
+    animation: loaderFadeIn 0.3s ease forwards;
+    animation-delay: 0.3s;
+}
+
+/* Slide out animation - middle to top (exits screen) */
+.page-transition-overlay.active .transition-panel {
+    /* Start at middle position (covering screen) */
+    transform: translateY(0%);
+    animation: wipeUpExit 0.8s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+.page-transition-overlay.active .transition-loader {
+    opacity: 1;
+    animation: loaderFadeOut 0.3s ease forwards;
+}
+
+/* Slide up from bottom to middle (covers screen) */
+@keyframes wipeUpCover {
+    0% {
+        transform: translateY(100%);
+    }
+    100% {
+        transform: translateY(0%);
+    }
+}
+
+/* Continue sliding from middle to top (exits screen) */
+@keyframes wipeUpExit {
+    0% {
+        transform: translateY(0%);
+    }
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+/* Loader fade in */
+@keyframes loaderFadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Loader fade out */
+@keyframes loaderFadeOut {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Page States */
+body {
+    overflow-x: hidden;
+}
+
+/* Hide page content by default (prevents flash) */
+body main,
+body header,
+body footer {
+    opacity: 0;
+}
+
+/* Hide page during transition out */
+body.page-transitioning-out {
+    overflow: hidden;
+}
+
+/* Show page content when loaded (slider will be covering it) */
+body.page-loaded main,
+body.page-loaded header,
+body.page-loaded footer {
+    opacity: 1 !important;
+}
+
+/* When transitioning, ensure content is visible under the slider */
+body.page-transitioning-in main,
+body.page-transitioning-in header,
+body.page-transitioning-in footer {
+    opacity: 1 !important;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: auto;
+}
+

@@ -1,0 +1,1134 @@
+/* ============================================
+   APEX GYM - PROFESSIONAL POLISH & FIXES
+   Clean, modern, and flawless
+   ============================================ */
+
+/* ============================================
+   NUCLEAR OPTION - DISABLE ALL TRANSITIONS
+   ============================================ */
+
+/* Force hide ALL Locava transition elements globally on gym pages */
+html.gym-page .page-transition-overlay,
+html.gym-page .initial-loading-screen,
+html.gym-page .transition-panel,
+html.gym-page .transition-text,
+html.gym-page .transition-logo,
+body.gym-page .page-transition-overlay,
+body.gym-page .initial-loading-screen,
+body.gym-page .transition-panel,
+body.gym-page .transition-text,
+body.gym-page .transition-logo {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translateY(100%) !important;
+    z-index: -9999 !important;
+}
+
+/* Ensure gym pages are always visible */
+html.gym-page,
+html.gym-page body,
+body.gym-page {
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Disable ALL animations on transition elements */
+.page-transition-overlay *,
+.initial-loading-screen *,
+.transition-panel *,
+.transition-text *,
+.transition-logo * {
+    animation: none !important;
+    transition: none !important;
+}
+
+/* ============================================
+   REMOVE ANNOYING SELECTION HIGHLIGHTS
+   ============================================ */
+
+/* Remove blue selection highlight - use brand colors */
+::selection {
+    background: rgba(255, 107, 0, 0.2);
+    color: inherit;
+}
+
+::-moz-selection {
+    background: rgba(255, 107, 0, 0.2);
+    color: inherit;
+}
+
+/* Prevent text selection on UI elements */
+.nav-toggle,
+.btn,
+button,
+.nav-link,
+.section-badge,
+.feature-icon,
+.stat-number,
+.pricing-badge {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Remove tap highlight on mobile */
+* {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+}
+
+/* Remove outline on click but keep for keyboard navigation */
+*:focus:not(:focus-visible) {
+    outline: none;
+}
+
+*:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+/* ============================================
+   FIX NAVIGATION TOGGLE & MENU
+   ============================================ */
+
+/* Clean navigation toggle - no background boxes */
+.nav-toggle {
+    background: transparent !important;
+    border: none !important;
+    padding: var(--space-2) !important;
+    border-radius: 0 !important;
+    cursor: pointer !important;
+    z-index: 1001 !important;
+}
+
+.nav-toggle:hover {
+    background: transparent !important;
+    transform: none !important;
+}
+
+.nav-toggle span {
+    background: white !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    display: block !important;
+}
+
+.nav-toggle:hover span {
+    background: var(--color-primary) !important;
+}
+
+/* Mobile menu overlay - professional dark backdrop */
+.nav-menu {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+@media (max-width: 1100px) {
+    .nav-menu {
+        position: fixed !important;
+        top: 70px !important;
+        left: -100% !important;
+        width: 100% !important;
+        height: calc(100vh - 70px) !important;
+        background: rgba(10, 10, 10, 0.98) !important;
+        backdrop-filter: blur(20px) !important;
+        -webkit-backdrop-filter: blur(20px) !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        z-index: 1000 !important;
+        overflow-y: auto !important;
+    }
+
+    .nav-menu.active {
+        left: 0 !important;
+    }
+
+    .nav-toggle {
+        display: flex !important;
+    }
+}
+
+/* Clean nav links - no boxes */
+.nav-link {
+    background: transparent !important;
+    border: none !important;
+    padding: var(--space-2) 0 !important;
+}
+
+/* ============================================
+   FIX SECTION HEADERS - REMOVE BADGE OVERLAP
+   ============================================ */
+
+.section-header {
+    margin-bottom: var(--space-12);
+    padding-top: var(--space-8);
+}
+
+.section-badge {
+    display: inline-block;
+    margin-bottom: var(--space-4);
+    padding: var(--space-2) var(--space-4);
+    background: rgba(255, 107, 0, 0.1);
+    color: var(--color-primary);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.section-title {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+/* ============================================
+   REMOVE CHEAP EFFECTS - MAKE IT PROFESSIONAL
+   ============================================ */
+
+/* Remove excessive animations */
+@keyframes pulse {
+    /* Disabled - too cheap looking */
+    0%, 100% {
+        box-shadow: none;
+    }
+}
+
+.btn-primary:hover,
+.pricing-card .btn-secondary:hover {
+    animation: none !important;
+}
+
+/* Remove button ripple - too gimmicky */
+.btn::before {
+    display: none !important;
+}
+
+/* Subtle, professional hover effects only */
+.btn {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   PROFESSIONAL CARD HOVERS
+   ============================================ */
+
+/* Subtle card hovers - no excessive scaling */
+.program-card,
+.trainer-card,
+.pricing-card,
+.feature-card,
+.testimonial-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.program-card:hover,
+.trainer-card:hover,
+.feature-card:hover,
+.testimonial-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 20px 40px rgba(255, 107, 0, 0.15) !important;
+}
+
+/* Remove excessive image zoom */
+.program-card:hover img,
+.trainer-card:hover img {
+    transform: scale(1.05) !important;
+}
+
+/* Remove icon rotation - too playful */
+.program-icon {
+    transition: transform 0.3s ease;
+}
+
+.program-card:hover .program-icon {
+    transform: scale(1.1) !important;
+}
+
+/* ============================================
+   PROFESSIONAL OVERLAYS
+   ============================================ */
+
+/* Clean overlay effects - no excessive opacity changes */
+.program-overlay,
+.trainer-overlay {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.9) 0%,
+        rgba(0, 0, 0, 0.4) 100%
+    );
+}
+
+.program-card:hover .program-overlay,
+.trainer-card:hover .program-overlay {
+    opacity: 1;
+}
+
+/* ============================================
+   FIX: Pricing Card Button Visibility
+   ============================================ */
+
+/* Fix white-on-white buttons in Basic and Elite plans */
+.pricing-card .btn-secondary {
+    background: var(--color-primary) !important;
+    color: white !important;
+    border: 2px solid var(--color-primary) !important;
+}
+
+.pricing-card .btn-secondary:hover {
+    background: var(--color-secondary) !important;
+    color: white !important;
+    border-color: var(--color-secondary) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(255, 107, 0, 0.3) !important;
+}
+
+/* Featured card (Pro plan) keeps primary button */
+.pricing-card-featured .btn-primary {
+    background: white !important;
+    color: var(--color-primary) !important;
+    border: 2px solid white !important;
+}
+
+.pricing-card-featured .btn-primary:hover {
+    background: var(--color-primary) !important;
+    color: white !important;
+    border-color: var(--color-primary) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3) !important;
+}
+
+/* ============================================
+   PROFESSIONAL ANIMATIONS - SUBTLE & CLEAN
+   ============================================ */
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Professional button icon animation */
+.btn i {
+    transition: transform 0.3s ease;
+}
+
+.btn:hover i {
+    transform: translateX(3px);
+}
+
+/* ============================================
+   CLEAN HOVER STATES
+   ============================================ */
+
+/* Remove excessive shadows and glows */
+.pricing-card-featured {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+.pricing-card-featured:hover {
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Professional stat card hover */
+.stat-card {
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    background: var(--color-primary);
+}
+
+.stat-card:hover .stat-number,
+.stat-card:hover .stat-label {
+    color: white;
+}
+
+/* ============================================
+   PROFESSIONAL FOCUS STATES
+   ============================================ */
+
+/* Only show focus for keyboard navigation */
+.btn:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   IMAGE ENHANCEMENTS
+   ============================================ */
+
+/* Lazy loading fade-in */
+img {
+    transition: opacity 0.3s ease;
+}
+
+img[loading="lazy"] {
+    opacity: 0;
+}
+
+img[loading="lazy"].loaded {
+    opacity: 1;
+}
+
+/* Image overflow fix */
+.program-card-image,
+.trainer-card-image {
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+}
+
+/* ============================================
+   CLEAN HERO SECTIONS
+   ============================================ */
+
+/* Subtle gradient text - no excessive glow */
+.gradient-text {
+    background: linear-gradient(135deg, #FF6B00 0%, #FFA500 50%, #FFD700 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ============================================
+   ENHANCED FORM INPUTS
+   ============================================ */
+
+.form-input,
+.form-textarea,
+.form-select {
+    transition: all 0.3s ease;
+    border: 2px solid var(--color-gray-300);
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(255, 107, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   ENHANCED NAVIGATION
+   ============================================ */
+
+/* Navbar scroll effect */
+.navbar {
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(26, 26, 26, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Nav link hover effect - centered lines top and bottom */
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Top line */
+.nav-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 1px;
+    background: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+/* Bottom line */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+/* Expand both lines on hover/active */
+.nav-link:hover::before,
+.nav-link.active::before,
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Active nav link */
+.nav-link.active {
+    color: var(--color-primary);
+}
+
+/* Mobile menu animation */
+.nav-menu {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.3s ease;
+}
+
+/* ============================================
+   CLEAN PRICING CARDS
+   ============================================ */
+
+/* No pulsing badges - keep it professional */
+.pricing-badge {
+    animation: none !important;
+}
+
+/* ============================================
+   CLEAN FOOTER
+   ============================================ */
+
+.footer-link {
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: var(--color-primary);
+}
+
+.social-link {
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    background: var(--color-primary);
+    transform: translateY(-3px);
+}
+
+/* ============================================
+   LOADING STATES
+   ============================================ */
+
+/* Skeleton loading for images */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+.loading-skeleton {
+    background: linear-gradient(
+        90deg,
+        #f0f0f0 25%,
+        #e0e0e0 50%,
+        #f0f0f0 75%
+    );
+    background-size: 1000px 100%;
+    animation: shimmer 2s infinite;
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON
+   ============================================ */
+
+.scroll-to-top {
+    position: fixed;
+    bottom: var(--space-6);
+    right: var(--space-6);
+    width: 48px;
+    height: 48px;
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    background: var(--color-secondary);
+    transform: translateY(-3px);
+}
+
+.scroll-to-top:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE ENHANCEMENTS
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Simpler hover effects on mobile */
+    .program-card:hover,
+    .trainer-card:hover,
+    .pricing-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .scroll-to-top {
+        width: 44px;
+        height: 44px;
+        bottom: var(--space-4);
+        right: var(--space-4);
+    }
+}
+
+/* ============================================
+   ENHANCED CONTACT FORM
+   ============================================ */
+
+.contact-form {
+    position: relative;
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: var(--space-6);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: var(--space-2);
+    font-weight: 600;
+    color: var(--color-gray-700);
+    transition: color 0.3s ease;
+}
+
+.form-group.focused label {
+    color: var(--color-primary);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+    border: 2px solid var(--color-gray-300);
+    border-radius: var(--radius-lg);
+    font-size: var(--text-base);
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(255, 107, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.form-group input.valid {
+    border-color: #10b981;
+}
+
+.form-group input.invalid {
+    border-color: #ef4444;
+}
+
+/* Success/Error icons */
+.form-group input.valid::after,
+.form-group input.invalid::after {
+    position: absolute;
+    right: var(--space-4);
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+}
+
+.form-group input.valid::after {
+    content: '\f00c';
+    color: #10b981;
+}
+
+.form-group input.invalid::after {
+    content: '\f00d';
+    color: #ef4444;
+}
+
+/* ============================================
+   ENHANCED TESTIMONIALS
+   ============================================ */
+
+.testimonial-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.author-image {
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover .author-image {
+    transform: scale(1.1);
+}
+
+/* ============================================
+   ENHANCED CTA SECTION
+   ============================================ */
+
+.cta-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 107, 0, 0.9) 0%,
+        rgba(255, 140, 0, 0.8) 100%
+    );
+    z-index: 1;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* ============================================
+   ENHANCED PROGRAM CARDS
+   ============================================ */
+
+.program-overlay {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.program-card:hover .program-overlay {
+    opacity: 1;
+}
+
+.program-icon {
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.program-card:hover .program-icon {
+    transform: scale(1.2) rotate(10deg);
+}
+
+/* ============================================
+   ENHANCED TRAINER CARDS
+   ============================================ */
+
+.trainer-card-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.trainer-card-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to top,
+        rgba(255, 107, 0, 0.8) 0%,
+        transparent 50%
+    );
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.trainer-card:hover .trainer-card-image::after {
+    opacity: 1;
+}
+
+.trainer-social {
+    transition: transform 0.3s ease;
+}
+
+.trainer-card:hover .trainer-social {
+    transform: translateY(-10px);
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON
+   ============================================ */
+
+.scroll-to-top {
+    position: fixed;
+    bottom: var(--space-8);
+    right: var(--space-8);
+    width: 50px;
+    height: 50px;
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(255, 107, 0, 0.4);
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    background: var(--color-secondary);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(255, 107, 0, 0.6);
+}
+
+/* ============================================
+   PAGE TRANSITION IMPROVEMENTS
+   ============================================ */
+
+/* Fade in content on page load */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-content {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* ============================================
+   ACCESSIBILITY IMPROVEMENTS
+   ============================================ */
+
+/* Skip to main content link */
+.skip-to-main {
+    position: absolute;
+    top: -100px;
+    left: 0;
+    background: var(--color-primary);
+    color: white;
+    padding: var(--space-3) var(--space-6);
+    text-decoration: none;
+    z-index: 10000;
+    transition: top 0.3s ease;
+}
+
+.skip-to-main:focus {
+    top: 0;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .btn {
+        border-width: 3px;
+    }
+
+    .gradient-text {
+        -webkit-text-fill-color: var(--color-primary);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* ============================================
+   FINAL PROFESSIONAL POLISH
+   ============================================ */
+
+/* Remove any remaining cheap effects */
+.feature-icon,
+.stat-icon {
+    animation: none !important;
+}
+
+/* Clean, professional image containers */
+.program-image,
+.trainer-image {
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+}
+
+/* Professional testimonial cards */
+.testimonial-card {
+    background: white;
+    border: 1px solid var(--color-gray-200);
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Clean CTA sections */
+.cta-section {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Professional form inputs */
+input,
+textarea,
+select {
+    font-family: var(--font-body);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.1) !important;
+}
+
+/* Remove excessive transforms on form focus */
+.form-group input:focus,
+.form-group textarea:focus {
+    transform: none !important;
+}
+
+/* Clean navbar on scroll */
+.navbar.scrolled {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Professional link underlines */
+.nav-link::after {
+    height: 2px;
+    background: var(--color-primary);
+}
+
+/* Clean feature cards */
+.feature-card {
+    background: white;
+    border: 1px solid var(--color-gray-200);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Professional program cards */
+.program-card {
+    background: white;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+}
+
+/* Clean trainer cards */
+.trainer-card {
+    background: white;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+}
+
+/* Remove excessive box shadows */
+* {
+    box-shadow: none;
+}
+
+.pricing-card,
+.program-card,
+.trainer-card,
+.feature-card,
+.testimonial-card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.pricing-card:hover,
+.program-card:hover,
+.trainer-card:hover,
+.feature-card:hover,
+.testimonial-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.pricing-card-featured {
+    box-shadow: 0 8px 32px rgba(255, 107, 0, 0.15) !important;
+}
+
+.pricing-card-featured:hover {
+    box-shadow: 0 12px 40px rgba(255, 107, 0, 0.2) !important;
+}
+
+/* Professional buttons - final override */
+.btn {
+    box-shadow: none !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* ============================================
+   MOBILE OPTIMIZATION - FINAL POLISH
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Ensure proper spacing on mobile */
+    .container {
+        padding-left: var(--space-4) !important;
+        padding-right: var(--space-4) !important;
+    }
+
+    /* Make hero text readable on mobile */
+    .hero-title {
+        font-size: clamp(2rem, 8vw, 3.5rem) !important;
+        line-height: 1.1 !important;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(1rem, 4vw, 1.25rem) !important;
+    }
+
+    /* Stack buttons on mobile */
+    .hero-cta,
+    .cta-buttons {
+        flex-direction: column !important;
+        gap: var(--space-3) !important;
+    }
+
+    .btn-lg {
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    /* Optimize cards for mobile */
+    .pricing-grid,
+    .programs-grid,
+    .trainers-grid,
+    .features-grid {
+        grid-template-columns: 1fr !important;
+        gap: var(--space-4) !important;
+    }
+
+    /* Ensure nav links are tappable on mobile */
+    .nav-menu.active .nav-link {
+        padding: var(--space-4) var(--space-6) !important;
+        font-size: 1.25rem !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    /* Fix section spacing on mobile */
+    section {
+        padding: var(--space-16) 0 !important;
+    }
+
+    /* Optimize images for mobile */
+    .hero-video,
+    .hero-image {
+        height: 50vh !important;
+        object-fit: cover !important;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Extra small mobile devices */
+    .hero-title {
+        font-size: 2rem !important;
+    }
+
+    .section-title {
+        font-size: 1.75rem !important;
+    }
+
+    /* Smaller padding on very small screens */
+    .container {
+        padding-left: var(--space-3) !important;
+        padding-right: var(--space-3) !important;
+    }
+
+    section {
+        padding: var(--space-12) 0 !important;
+    }
+}
+
+.btn:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--color-secondary);
+}
+
+/* Clean scroll-to-top */
+.scroll-to-top {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.scroll-to-top:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2) !important;
+}

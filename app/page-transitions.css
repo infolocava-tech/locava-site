@@ -1,0 +1,62 @@
+/* Minimal styles for the initial loading screen (page transitions removed) */
+
+.initial-loading-screen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background: #000000;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  visibility: visible;
+  transition: none;
+  transform: translateY(0);
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+body.template-page .initial-loading-screen {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+.initial-loading-screen.hide {
+  animation: slideUpLoadingExit 0.7s cubic-bezier(0.33, 1, 0.68, 1) forwards;
+}
+
+@keyframes slideUpLoadingExit {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.loading-text {
+  color: #ffffff;
+  font-size: clamp(24px, 4vw, 48px);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  font-family: var(--font-family-base);
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+  transform: translateY(0);
+}
+
+.loading-text.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.loading-text.final {
+  opacity: 1;
+  transform: translateY(0);
+}

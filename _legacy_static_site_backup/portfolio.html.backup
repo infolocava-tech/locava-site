@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQVP5XVE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-NBGQVP5XVE');
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Locava | Portfolio</title>
+    <meta
+      name="description"
+      content="Browse recent Locava web design projects, see sector highlights, and explore our case study format."
+    />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.locava.ca/portfolio.html" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.locava.ca/portfolio.html" />
+    <meta property="og:title" content="Locava | Portfolio" />
+    <meta property="og:description" content="Browse recent Locava web design projects, see sector highlights, and explore our case study format." />
+    <meta property="og:image" content="https://www.locava.ca/images/laptop-showing-locava.webp" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.locava.ca/portfolio.html" />
+    <meta name="twitter:title" content="Locava | Portfolio" />
+    <meta name="twitter:description" content="Browse recent Locava web design projects, see sector highlights, and explore our case study format." />
+    <meta name="twitter:image" content="https://www.locava.ca/images/laptop-showing-locava.webp" />
+
+    <!-- Favicons -->
+    <link rel="icon" href="/favicon.ico?v=4" sizes="32x32" />
+    <link rel="icon" href="/icon.svg?v=4" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
+    <link rel="manifest" href="/site.webmanifest?v=4" />
+
+    <!-- Additional meta for better search appearance -->
+    <meta name="theme-color" content="#000000" />
+    <meta name="msapplication-TileColor" content="#000000" />
+    <meta name="msapplication-TileImage" content="/icon-512.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="images/locava-logo-new.png" fetchpriority="high" />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.locava.ca/"
+      }, {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Portfolio",
+        "item": "https://www.locava.ca/portfolio.html"
+      }]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Skip to main content</a>
+    <header class="site-header site-header--dark arqos-nav" data-nav>
+      <div class="arqos-nav__bar">
+        <a class="arqos-nav__brand" href="index.html" aria-label="Locava">
+          <img src="images/locava-logo-new.png" alt="Locava" class="arqos-nav__logo">
+        </a>
+
+        <nav class="arqos-nav__center" aria-label="Primary navigation">
+          <div class="arqos-nav__tray">
+            <ul class="arqos-nav__list">
+              <li class="arqos-nav__item">
+                <span class="arqos-nav__index" aria-hidden="true">1.0</span>
+                <a href="index.html">Home</a>
+              </li>
+              <li class="arqos-nav__item">
+                <span class="arqos-nav__index" aria-hidden="true">2.0</span>
+                <a href="pricing.html">Pricing</a>
+              </li>
+              <li class="arqos-nav__item">
+                <span class="arqos-nav__index" aria-hidden="true">3.0</span>
+                <a href="portfolio.html" aria-current="page">Portfolio</a>
+              </li>
+              <li class="arqos-nav__item">
+                <span class="arqos-nav__index" aria-hidden="true">4.0</span>
+                <a href="about.html">About</a>
+              </li>
+              <li class="arqos-nav__item">
+                <span class="arqos-nav__index" aria-hidden="true">5.0</span>
+                <a href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="arqos-nav__toggle-wrapper">
+          <span class="arqos-nav__toggle-glow" aria-hidden="true"></span>
+          <button
+            class="arqos-nav__toggle"
+            type="button"
+            data-nav-toggle
+            aria-expanded="false"
+            aria-controls="arqos-nav-overlay"
+            aria-label="Open menu"
+          >
+            <span class="arqos-nav__toggle-dots" aria-hidden="true"></span>
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="arqos-nav__overlay" id="arqos-nav-overlay" data-nav-overlay aria-hidden="true">
+      <div class="arqos-nav__overlay-backdrop" data-nav-close aria-hidden="true"></div>
+      <section class="arqos-nav__overlay-panel" aria-label="Menu panel">
+        <div class="arqos-nav__overlay-header">
+          <a class="arqos-nav__brand arqos-nav__brand--overlay" href="index.html" aria-label="Locava">
+            <img src="images/locava-logo-new.png" alt="Locava" class="arqos-nav__logo arqos-nav__logo--overlay">
+          </a>
+          <button class="arqos-nav__close" type="button" data-nav-close aria-label="Close menu">
+            <span class="sr-only">Close menu</span>
+          </button>
+        </div>
+        <div class="arqos-nav__overlay-body">
+          <div class="arqos-nav__overlay-menu">
+            <p class="arqos-nav__overlay-label">Menu</p>
+            <ul class="arqos-nav__overlay-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="arqos-nav__overlay-meta">
+            <p class="arqos-nav__overlay-caption">Let's Talk</p>
+            <a class="arqos-nav__overlay-link" href="mailto:info@locava.ca">info@locava.ca</a>
+            <a class="arqos-nav__overlay-link" href="tel:+12369950243">
+              <span aria-hidden="true" class="arqos-nav__overlay-icon">＋</span>
+              (236) 995-0243
+            </a>
+          </div>
+          <div class="arqos-nav__overlay-social" aria-label="Social media">
+            <a href="https://www.instagram.com/locava.ca/" target="_blank" rel="noopener noreferrer">
+              <span class="arqos-nav__index" aria-hidden="true">1.0</span> Instagram
+            </a>
+            <a href="https://www.linkedin.com/company/locava-canada/" target="_blank" rel="noopener noreferrer">
+              <span class="arqos-nav__index" aria-hidden="true">2.0</span> LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <main id="main">
+      <section id="portfolio-hero" class="section section--light section--tight section--page-hero section--page-hero--deep">
+        <div class="container">
+          <div class="stack" style="max-width: 62ch">
+            <h1 class="section__heading">View our work</h1>
+            <p class="section__subheading">
+              Explore concept builds and live assets crafted to show the strategy, polish, and performance-first thinking we bring to every engagement.
+            </p>
+            <div class="cta-group">
+              <a class="button button--primary" href="contact.html">Get Free Quote</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio-grid" class="section section--light">
+        <div class="container">
+          <header class="section__header">
+            <p class="section__eyebrow">PF-01</p>
+            <h2 class="section__heading">Featured projects</h2>
+            <p class="section__subheading">
+              These concept prototypes highlight how we plan, design, and develop for hospitality, fitness, beauty, and lifestyle brands. Each includes the strategy artifacts and launch assets clients receive.
+            </p>
+          </header>
+          <div class="portfolio-grid">
+            <!-- Ethereal - Fine Dining -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>Ethereal</h3>
+                <p>Fine Dining · Luxury restaurant experience</p>
+                <a class="button button--secondary" href="https://ethereal-resturant.netlify.app" target="_blank" rel="noopener noreferrer">View Live Site</a>
+              </div>
+            </article>
+
+            <!-- Lumière - Luxury Restaurant -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>Lumière</h3>
+                <p>Fine Dining · Michelin-star luxury dining</p>
+                <a class="button button--secondary" href="https://lumiere123.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site</a>
+              </div>
+            </article>
+
+            <!-- Haven Realty - Real Estate -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>Haven Realty</h3>
+                <p>Real Estate · Professional property listings</p>
+                <a class="button button--secondary" href="portfolio/templates/haven-realty/index.html" target="_blank" rel="noopener noreferrer">View Live Site</a>
+              </div>
+            </article>
+
+            <!-- APEX Elite Fitness - Gym -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>APEX Elite Fitness</h3>
+                <p>Fitness · Premier training facility</p>
+                <a class="button button--secondary" href="/portfolio/gym">View Live Site</a>
+              </div>
+            </article>
+
+            <!-- Artisan Brew - Cafe -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>Artisan Brew</h3>
+                <p>Cafe · Premium coffee roastery</p>
+                <a class="button button--secondary" href="portfolio/templates/cafe/index.html" target="_blank" rel="noopener noreferrer">View Live Site</a>
+              </div>
+            </article>
+
+            <!-- Luxe Beauty Atelier - Salon -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>Luxe Beauty Atelier</h3>
+                <p>Beauty · Luxury salon & spa</p>
+                <a class="button button--secondary" href="portfolio/templates/salon/index.html" target="_blank" rel="noopener noreferrer">View Live Site</a>
+              </div>
+            </article>
+
+            <!-- The Gentleman's Club - Barbershop -->
+            <article class="portfolio-tile portfolio-tile--no-image">
+              <div class="portfolio-tile__overlay portfolio-tile__overlay--always-visible">
+                <h3>The Gentleman's Club</h3>
+                <p>Grooming · Luxury men's barbershop</p>
+                <a class="button button--secondary" href="portfolio/templates/barbershop/index.html" target="_blank" rel="noopener noreferrer">View Live Site</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio-review" class="section section--dark">
+        <div class="container">
+          <header class="section__header">
+            <p class="section__eyebrow">PF-02</p>
+            <h2 class="section__heading">How we review work together</h2>
+            <p class="section__subheading">
+              From first moodboards to final QA, here’s what you can expect when we collaborate.
+            </p>
+          </header>
+          <div class="card-grid card-grid--metrics">
+            <article class="card card--dark metric-card">
+              <span class="metric-card__value">Strategy</span>
+              <h3 class="metric-card__title">Blueprint deck</h3>
+              <p class="metric-card__text">
+                We kick off with a positioning workshop and share a deck that covers goals, audience, voice, and success metrics.
+              </p>
+              <ul class="metric-card__list">
+                <li>Competitive + keyword audit snapshot</li>
+                <li>Homepage wireframe and copy outline</li>
+                <li>Content prompts for your team</li>
+              </ul>
+            </article>
+            <article class="card card--dark metric-card">
+              <span class="metric-card__value">Design</span>
+              <h3 class="metric-card__title">High-fidelity passes</h3>
+              <p class="metric-card__text">
+                Two rounds of polished screens with animation notes, responsive previews, and accessibility considerations baked in.
+              </p>
+              <ul class="metric-card__list">
+                <li>Figma prototypes with comment threads</li>
+                <li>Annotated component library</li>
+                <li>Brand-ready typography &amp; color systems</li>
+              </ul>
+            </article>
+            <article class="card card--dark metric-card">
+              <span class="metric-card__value">Build</span>
+              <h3 class="metric-card__title">Launch kit</h3>
+              <p class="metric-card__text">
+                Development happens alongside weekly Loom updates, ending with a complete launch kit and 30-day optimization audit.
+              </p>
+              <ul class="metric-card__list">
+                <li>QA checklist + performance reports</li>
+                <li>CMS documentation and training videos</li>
+                <li>Launch-day social + email copy</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__column">
+            <h4>Locava</h4>
+            <p>
+              Locava designs and builds conversion-focused websites for British Columbia brands
+              ready to stand out.
+            </p>
+          </div>
+          <div class="footer__column">
+            <h4>Quick Links</h4>
+            <ul class="footer__links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__column">
+            <h4>Contact</h4>
+            <div class="footer__contact">
+              <a class="footer__contact-link" href="mailto:info@locava.ca">info@locava.ca</a>
+              <a class="footer__contact-link" href="tel:+12369950243">+1 (236) 995-0243</a>
+              <span class="footer__contact-note">British Columbia, Canada</span>
+            </div>
+          </div>
+          <div class="footer__column">
+            <h4>Follow Us</h4>
+            <div class="footer__social">
+              <a href="https://www.instagram.com/locava.ca/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://www.linkedin.com/company/locava-canada/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© <span id="footer-year">2024</span> Locava</span>
+          <div class="icon-row">
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+        <!-- Apple Animations -->
+    <script src="apple-animations.js" defer></script>
+
+    <!-- Existing scripts -->
+    <script src="preload.js" defer></script>
+    <script src="scripts.js" defer></script>
+    <script src="scripts/analytics-consent.js" defer></script>
+
+  </body>
+</html>

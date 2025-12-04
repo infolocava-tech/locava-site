@@ -1,0 +1,180 @@
+/* ===================================
+   MODERN PORTFOLIO GRID - 2x2 CARDS
+   Clean, side-by-side layout
+   =================================== */
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+}
+
+/* Portfolio Section Background */
+#portfolio-grid {
+  background-color: #f5f5f5;
+  padding: 60px 0;
+}
+
+/* Container */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Modern Portfolio Grid - FORCE 2 COLUMNS */
+.portfolio-grid-modern {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 32px !important;
+  margin-top: 60px !important;
+  list-style: none !important;
+  padding: 0 !important;
+}
+
+/* Ensure each card takes exactly 1 column */
+.portfolio-grid-modern > * {
+  grid-column: span 1 !important;
+  min-width: 0 !important;
+}
+
+/* Portfolio Card - Clean card design */
+.portfolio-card {
+  display: block !important;
+  text-decoration: none !important;
+  color: inherit !important;
+  background: #ffffff !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08) !important;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12) !important;
+}
+
+/* Card Image Container - Compact 4:3 ratio */
+.portfolio-card__image {
+  position: relative !important;
+  width: 100% !important;
+  height: 0 !important;
+  padding-bottom: 75% !important; /* 4:3 aspect ratio */
+  overflow: hidden !important;
+  background: #e8e8e8 !important;
+}
+
+.portfolio-card__image img {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.4s ease !important;
+}
+
+.portfolio-card:hover .portfolio-card__image img {
+  transform: scale(1.05) !important;
+}
+
+/* Overlay */
+.portfolio-card__overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(0, 0, 0, 0) !important;
+  transition: background 0.3s ease !important;
+  pointer-events: none !important;
+}
+
+.portfolio-card:hover .portfolio-card__overlay {
+  background: rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Card Content */
+.portfolio-card__content {
+  padding: 24px !important;
+  background: #ffffff !important;
+}
+
+.portfolio-card__title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  margin: 0 0 12px 0 !important;
+  color: #000000 !important;
+  line-height: 1.3 !important;
+}
+
+/* Meta Information */
+.portfolio-card__meta {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+.portfolio-card__category {
+  font-size: 0.875rem !important;
+  color: #666666 !important;
+  font-weight: 400 !important;
+}
+
+.portfolio-card__year {
+  font-size: 0.875rem !important;
+  color: #999999 !important;
+  font-weight: 400 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 30px !important;
+  }
+
+  .portfolio-grid-modern {
+    gap: 28px !important;
+  }
+
+  .portfolio-card__title {
+    font-size: 1.375rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px !important;
+  }
+
+  .portfolio-grid-modern {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .portfolio-card__content {
+    padding: 20px !important;
+  }
+
+  .portfolio-card__title {
+    font-size: 1.25rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-grid-modern {
+    gap: 20px !important;
+  }
+
+  .portfolio-card__title {
+    font-size: 1.125rem !important;
+  }
+
+  .portfolio-card__category,
+  .portfolio-card__year {
+    font-size: 0.8125rem !important;
+  }
+}
+

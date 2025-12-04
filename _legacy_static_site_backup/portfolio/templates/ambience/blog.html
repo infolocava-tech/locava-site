@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Ambience Real Estate</title>
+    <meta name="description" content="Latest insights, market trends, and expert advice on real estate">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Raleway:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+    
+    <style>
+        .blog-hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding: var(--spacing-xxl) 0;
+            position: relative;
+            background: linear-gradient(135deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.5) 100%), 
+                        linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+        }
+        
+        .blog-hero-content {
+            z-index: 1;
+            text-align: center;
+            color: var(--color-secondary);
+            width: 90%;
+            max-width: 1400px;
+        }
+        
+        .blog-hero h1 {
+            font-family: var(--font-italiana);
+            font-size: clamp(54px, 8vw, 110px);
+            color: var(--color-secondary);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .blog-hero p {
+            font-size: 22px;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .blog-listing {
+            padding: var(--spacing-xxl) 0;
+            background: var(--color-bg-light);
+        }
+        
+        .blog-listing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: var(--spacing-lg);
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+        
+        @media (max-width: 809px) {
+            .blog-listing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <svg width="204" height="40" viewBox="0 0 204 40" fill="none">
+                        <text x="0" y="30" font-family="Italiana" font-size="32" fill="currentColor">Ambience</text>
+                    </svg>
+                </a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="properties.html" class="nav-link">Properties</a>
+                <a href="featured-properties.html" class="nav-link">Featured Properties</a>
+                <a href="past-transactions.html" class="nav-link">Past Transactions</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="/contact?source=ambience-demo" class="nav-link">Let's Connect</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="blog-hero-content">
+            <h1>Stay Ahead in Real Estate</h1>
+            <p>Blog</p>
+        </div>
+    </section>
+
+    <!-- Blog Listing -->
+    <section class="blog-listing">
+        <div class="container">
+            <h2 class="section-title">Latest Insights & Market Trends</h2>
+            <p class="section-subtitle">Real Estate Tips & Expert Advice</p>
+            
+            <div class="blog-listing-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <svg width="100%" height="350" viewBox="0 0 400 350">
+                            <rect width="400" height="350" fill="#f0f0f0"/>
+                            <text x="50%" y="50%" text-anchor="middle" fill="#999" font-size="14">Blog Image</text>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Feb 26, 2025</span>
+                        <h3 class="blog-title">First-Time Homebuyer? Here's What You Need to Know</h3>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <svg width="100%" height="350" viewBox="0 0 400 350">
+                            <rect width="400" height="350" fill="#f0f0f0"/>
+                            <text x="50%" y="50%" text-anchor="middle" fill="#999" font-size="14">Blog Image</text>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Dec 3, 2024</span>
+                        <h3 class="blog-title">5 Key Trends Shaping the Real Estate Market in 2025</h3>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <svg width="100%" height="350" viewBox="0 0 400 350">
+                            <rect width="400" height="350" fill="#f0f0f0"/>
+                            <text x="50%" y="50%" text-anchor="middle" fill="#999" font-size="14">Blog Image</text>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Jan 28, 2025</span>
+                        <h3 class="blog-title">5 Key Tips to Sell Your Property Faster and at the Best Price</h3>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <svg width="100%" height="350" viewBox="0 0 400 350">
+                            <rect width="400" height="350" fill="#f0f0f0"/>
+                            <text x="50%" y="50%" text-anchor="middle" fill="#999" font-size="14">Blog Image</text>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Feb 15, 2025</span>
+                        <h3 class="blog-title">Understanding Property Valuations: A Complete Guide</h3>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <svg width="100%" height="350" viewBox="0 0 400 350">
+                            <rect width="400" height="350" fill="#f0f0f0"/>
+                            <text x="50%" y="50%" text-anchor="middle" fill="#999" font-size="14">Blog Image</text>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Jan 10, 2025</span>
+                        <h3 class="blog-title">Investment Properties: What to Look For</h3>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <svg width="100%" height="350" viewBox="0 0 400 350">
+                            <rect width="400" height="350" fill="#f0f0f0"/>
+                            <text x="50%" y="50%" text-anchor="middle" fill="#999" font-size="14">Blog Image</text>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Dec 20, 2024</span>
+                        <h3 class="blog-title">Luxury Real Estate: Market Insights for 2025</h3>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Find Your Dream Home Today</h2>
+                <p class="cta-subtitle">Buy, Sell & Rent Easily</p>
+                <div class="cta-buttons">
+                    <a href="/contact?source=ambience-demo" class="btn btn-primary">Let's Connect</a>
+                    <a href="properties.html" class="btn btn-secondary">View Properties</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Information</h3>
+                    <ul class="footer-list">
+                        <li>(310) 555-7890</li>
+                        <li>hello@julianrealestate.com</li>
+                        <li>1234 Main Street, Suite 500<br>Los Angeles, CA</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Pages</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="/contact?source=ambience-demo">Let's Connect</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">CMS</h3>
+                    <ul class="footer-list">
+                        <li><a href="properties.html">Featured Properties</a></li>
+                        <li><a href="#">Past Transactions</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>Designed by Dario Volkmann</p>
+                    <p>© 2025 Ambience. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    
+      <p class="demo-notice" style="font-size: 0.9rem; opacity: 0.75; margin-top: 12px; text-align: center;">Demo concept site. Not a real business. Designed by Locava.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
