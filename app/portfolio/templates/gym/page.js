@@ -34,7 +34,7 @@ export default function GymTemplate() {
 
       <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" strategy="afterInteractive" />
       <Script src={`${assetBase}js/script.js`} strategy="afterInteractive" />
-      <Script src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js" strategy="afterInteractive" />
+      <Script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" strategy="afterInteractive" />
       <Script id="gym-lenis" strategy="afterInteractive">
         {lenisInitScript}
       </Script>

@@ -1,5 +1,6 @@
 import Script from "next/script";
 import { loadPage } from "../../../../lib/loadHtml";
+import AwaraCursor from "./components/AwaraCursor";
 
 const assetBase = "/portfolio/templates/awara-realty/";
 const awaraContactPath = "/portfolio/templates/awara-realty/contact";
@@ -86,7 +87,7 @@ export function AwaraAssets() {
 
       {/* Lenis Smooth Scroll */}
       <Script
-        src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"
+        src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"
         strategy="afterInteractive"
       />
 
@@ -97,6 +98,8 @@ export function AwaraAssets() {
 
       {/* Lenis Init */}
       <Script id="awara-lenis" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: lenisInitScript }} />
+
+      <AwaraCursor />
     </>
   );
 }
@@ -128,7 +131,7 @@ export function AwaraBlogAssets() {
 
       {/* Lenis Smooth Scroll */}
       <Script
-        src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"
+        src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"
         strategy="afterInteractive"
       />
 
@@ -139,6 +142,8 @@ export function AwaraBlogAssets() {
 
       {/* Lenis Init */}
       <Script id="awara-lenis-blog" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: lenisInitScript }} />
+
+      <AwaraCursor />
     </>
   );
 }
@@ -170,7 +175,7 @@ export function AwaraPropertyAssets() {
 
       {/* Lenis Smooth Scroll */}
       <Script
-        src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"
+        src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"
         strategy="afterInteractive"
       />
 
@@ -182,6 +187,8 @@ export function AwaraPropertyAssets() {
 
       {/* Lenis Init */}
       <Script id="awara-lenis-property" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: lenisInitScript }} />
+
+      <AwaraCursor />
     </>
   );
 }
@@ -213,7 +220,7 @@ export function AwaraPropertiesListAssets() {
 
       {/* Lenis Smooth Scroll */}
       <Script
-        src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"
+        src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"
         strategy="afterInteractive"
       />
 
@@ -225,6 +232,8 @@ export function AwaraPropertiesListAssets() {
 
       {/* Lenis Init */}
       <Script id="awara-lenis-properties" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: lenisInitScript }} />
+
+      <AwaraCursor />
     </>
   );
 }

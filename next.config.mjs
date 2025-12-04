@@ -7,6 +7,11 @@ const nextConfig = {
   },
   // Output configuration
   output: 'standalone',
+  experimental: {
+    outputFileTracingIncludes: {
+      '/portfolio/**/*': ['./_legacy_static_site_backup/**/*'],
+    },
+  },
   // Image optimization - enabled for performance
   images: {
     // unoptimized: false, // Default is false
