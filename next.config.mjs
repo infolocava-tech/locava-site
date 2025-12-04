@@ -5,13 +5,11 @@ const nextConfig = {
     // Ignore ESLint errors during builds to prevent deployment failures
     ignoreDuringBuilds: true
   },
-  // Output configuration for Netlify
+  // Output configuration
   output: 'standalone',
   // Image optimization - enabled for performance
   images: {
-    // unoptimized: false, // Default is false, so we can just omit this or set to false explicitly if needed.
-    // For Netlify, we might need specific loader config if not using Netlify's plugin, 
-    // but removing 'unoptimized: true' is the first step requested.
+    // unoptimized: false, // Default is false
   },
   // Security Headers
   async headers() {

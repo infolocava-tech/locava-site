@@ -13,25 +13,28 @@ export default function ContactForm() {
 
         const form = event.target;
         const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
 
         try {
-            const response = await fetch("/", {
+            const response = await fetch("/api/contact", {
                 method: "POST",
-                headers: { "Content-Type": "application/x-www-form-urlencoded" },
-                body: new URLSearchParams(formData).toString(),
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(data),
             });
 
-            if (response.ok) {
+            const result = await response.json();
+
+            if (response.ok && result.success) {
                 setFormStatus("success");
                 form.reset();
             } else {
-                throw new Error("Form submission failed");
+                throw new Error(result.error || "Form submission failed");
             }
         } catch (error) {
             console.error("Submission error:", error);
             setFormStatus("error");
             setErrorMessage(
-                "Sorry, your message couldn't be sent due to a technical issue. Please give us a call instead."
+                error.message || "Sorry, your message couldn't be sent due to a technical issue. Please give us a call instead."
             );
         }
     };
@@ -111,22 +114,9 @@ export default function ContactForm() {
             id="contact-form"
             className="contact-form contact-form-redesign"
             name="contact"
-            method="POST"
-            data-netlify="true"
-            netlify-honeypot="bot-field"
             onSubmit={handleSubmit}
+            noValidate
         >
-            {/* Netlify form detection */}
-            <input type="hidden" name="form-name" value="contact" />
-
-            {/* Honeypot for spam protection */}
-            <p style={{ display: "none" }} aria-hidden="true">
-                <label>
-                    Don't fill this out if you're human:{" "}
-                    <input name="bot-field" tabIndex="-1" autoComplete="off" />
-                </label>
-            </p>
-
             <label htmlFor="name">
                 Name
                 <input
