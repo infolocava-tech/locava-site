@@ -90,9 +90,7 @@ export default function RootLayout({ children }) {
           gtag('config', 'G-NBGQVP5XVE');
         `}
         </Script>
-        <Script src="/preload.js" strategy="afterInteractive" />
-        <Script src="/apple-animations.js" strategy="afterInteractive" />
-        <Script src="/scripts.js" strategy="afterInteractive" />
+
         <Script src="/scripts/analytics-consent.js" strategy="afterInteractive" />
 
         {/* Global visibility handler for laptop sleep/wake */}

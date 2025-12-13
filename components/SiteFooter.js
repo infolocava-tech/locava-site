@@ -75,6 +75,12 @@ export default function SiteFooter() {
                         </div>
                     </div>
                 </div>
+                <div className="footer__location">
+                    <p>
+                        Based in BC, partnering with teams across Canada on full-stack
+                        platforms, integrations, and internal tools.
+                    </p>
+                </div>
                 <div className="footer__bottom">
                     <span>
                         © <span id="footer-year">{year}</span> Locava

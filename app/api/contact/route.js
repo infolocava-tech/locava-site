@@ -1,32 +1,42 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-const resendApiKey = process.env.RESEND_API_KEY;
-const resend = resendApiKey ? new Resend(resendApiKey) : null;
+// Helper function to create Resend instance (allows for easier testing)
+function createResendClient() {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error('RESEND_API_KEY is not configured');
+  }
+  return new Resend(apiKey);
+}
 
 export async function POST(request) {
   try {
     const body = await request.json();
     const { name, email, phone, company, budget, message } = body;
 
-    // Basic validation
-    if (!name || !email || !message) {
+    // Validate required fields
+    if (!name?.trim() || !email?.trim() || !message?.trim()) {
       return NextResponse.json(
-        { error: 'Name, email, and message are required fields.' },
+        { error: 'Name, email, and message are required fields' },
         { status: 400 }
+      );
+    }
+
+    // Create Resend client
+    let resend;
+    try {
+      resend = createResendClient();
+    } catch (error) {
+      console.error('Resend configuration error:', error);
+      return NextResponse.json(
+        { error: 'Email service is not configured. Please contact us directly at info@locava.com' },
+        { status: 500 }
       );
     }
 
     const emailTo = process.env.EMAIL_TO || 'info.locava@gmail.com';
     const emailFrom = process.env.EMAIL_FROM || 'onboarding@resend.dev';
-
-    if (!resend) {
-      console.error('RESEND_API_KEY is missing');
-      return NextResponse.json(
-        { error: 'Email service is not configured (missing API key).' },
-        { status: 500 }
-      );
-    }
 
     const { data, error } = await resend.emails.send({
       from: emailFrom,
